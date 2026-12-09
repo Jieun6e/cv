@@ -160,7 +160,7 @@ img {
   margin: 52px 0 34px;
   overflow: hidden;
   background-color: #202326;
-
+  background: url("profile.png") right 7% center / auto 120% no-repeat #202326;
   text-align: left;
 }
 
