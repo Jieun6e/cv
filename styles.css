@@ -258,6 +258,32 @@ body[data-lang="ko"] .lang-en {
   color: #596773;
 }
 
+.research-figure {
+  margin: 18px 0 6px;
+  padding: 14px 16px 12px;
+  border: 1px solid #e3e9ef;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 3px 15px rgba(31, 78, 120, 0.06);
+  break-inside: avoid;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.research-figure figcaption {
+  margin-top: 10px;
+  color: #596773;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: center;
+}
+
 .cv-entry h3 {
   display: flex;
   flex-wrap: wrap;
