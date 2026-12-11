@@ -160,7 +160,6 @@ img {
   margin: 52px 0 34px;
   overflow: hidden;
   background-color: #202326;
-  background: url("profile.png") right 7% center / auto 120% no-repeat #202326;
   text-align: left;
 }
 
@@ -217,7 +216,7 @@ body[data-lang="ko"] .lang-en {
   margin: 0 0 34px;
 }
 
-.cv-section > h2 {
+.cv-section>h2 {
   border-bottom: 1px solid var(--line);
   color: var(--text);
   font-family: "Open Sans", Arial, sans-serif;
@@ -358,7 +357,7 @@ body[data-lang="ko"] .lang-en {
   padding-left: 24px;
 }
 
-.cv-entry li + li {
+.cv-entry li+li {
   margin-top: 4px;
 }
 
@@ -474,7 +473,7 @@ footer a {
   .intro-header {
     min-height: 230px;
     margin-top: 0;
-    background: url("KakaoTalk_20260908_071837663.jpg") right center / auto 114% no-repeat #202326;
+    background-color: #202326;
   }
 
   .intro-header h1 {
@@ -482,11 +481,11 @@ footer a {
   }
 
   .intro-header .container {
-    width: min(100% - 190px, 760px);
-    margin-left: 16px;
+    width: min(100% - 32px, 760px);
+    margin: 0 auto;
   }
 
-  .cv-section > h2 {
+  .cv-section>h2 {
     font-size: 30px;
   }
 
@@ -507,6 +506,7 @@ footer a {
 }
 
 @media print {
+
   .navbar,
   .cv-download-wrap,
   footer {
@@ -538,7 +538,7 @@ footer a {
     margin-bottom: 18px;
   }
 
-  .cv-section > h2 {
+  .cv-section>h2 {
     font-size: 22px;
   }
 
